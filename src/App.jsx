@@ -44,7 +44,7 @@ export default function App() {
     }
 
     return result;
-  }, [tasks, search, filter]);
+  }, [safeTasks, search, filter]);
 
   const handleAdd = (title) => {
     const newTask = {
